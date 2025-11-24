@@ -1,3 +1,5 @@
+defunkt github project that referenced the new site:
+https://github.com/Entkenntnis/hacker.org?tab=readme-ov-file
 
 map: https://hack.arrrg.de/map
 
